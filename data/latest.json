@@ -1,7 +1,37 @@
 {
-  "collected_at": "2026-11-29T02:52:04.730613+00:00",
+  "collected_at": "2026-11-29T11:36:59.617674+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Chứng khoán tháng 12: Cơ hội hay sóng gió?",
+      "link": "https://cafef.vn/chung-khoan-thang-12-co-hoi-hay-song-gio-188261129175215974.chn",
+      "published": "Sun, 29 Nov 26 17:52:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Góc nhìn chuyên gia: Chứng khoán về vùng quá bán, hai cổ phiếu ngân hàng có định giá hiếm thấy",
+      "link": "https://cafef.vn/goc-nhin-chuyen-gia-chung-khoan-ve-vung-qua-ban-hai-co-phieu-ngan-hang-co-dinh-gia-hiem-thay-18826112916023982.chn",
+      "published": "Sun, 29 Nov 26 16:06:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "REE bị xử phạt vi phạm hành chính về thuế",
+      "link": "https://cafef.vn/ree-bi-xu-phat-vi-pham-hanh-chinh-ve-thue-188261129114531916.chn",
+      "published": "Sun, 29 Nov 26 11:45:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Một tỉnh miền Trung hút hơn 255.000 tỷ đồng vốn nội địa, Vingroup góp gần một nửa",
+      "link": "https://cafef.vn/mot-tinh-mien-trung-hut-hon-255000-ty-dong-von-noi-dia-vingroup-gop-gan-mot-nua-188261129094042539.chn",
+      "published": "Sun, 29 Nov 26 10:09:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Phó Tổng Giám đốc Nam Việt đăng ký mua 1 triệu cổ phiếu ANV",
+      "link": "https://cafef.vn/pho-tong-giam-doc-nam-viet-dang-ky-mua-1-trieu-co-phieu-anv-188261129094313399.chn",
+      "published": "Sun, 29 Nov 26 09:59:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "YeaH1 lấy ý kiến cổ đông liên quan đến vấn đề nhân sự",
@@ -273,34 +303,10 @@
       "published": "Fri, 27 Nov 26 09:47:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Tỷ phú Nguyễn Thị Phương Thảo chúc mừng 30 năm TTCK theo cách rất riêng: Tổ chức Hội nghị Dòng vốn quốc tế và khát vọng Việt  Nam",
-      "link": "https://cafef.vn/ty-phu-nguyen-thi-phuong-thao-chuc-mung-30-nam-ttck-theo-cach-rat-rieng-to-chuc-hoi-nghi-dong-von-quoc-te-va-khat-vong-viet-nam-188261127090835527.chn",
-      "published": "Fri, 27 Nov 26 09:10:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Giữa lúc VN-Index lao dốc, một tín hiệu từng xuất hiện năm 2019 và 2022 đang trở lại",
-      "link": "https://cafef.vn/giua-luc-vn-index-lao-doc-mot-tin-hieu-tung-xuat-hien-nam-2019-va-2022-dang-tro-lai-188261126232134563.chn",
-      "published": "Fri, 27 Nov 26 08:18:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Một cổ phiếu HoSE \"nằm sàn\" 6 phiên liên tiếp, Tổng Giám đốc bất ngờ muốn gom hàng",
-      "link": "https://cafef.vn/mot-co-phieu-hose-nam-san-6-phien-lien-tiep-tong-giam-doc-bat-ngo-muon-gom-hang-188261126233412808.chn",
-      "published": "Fri, 27 Nov 26 07:50:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "CTCK dự báo bất ngờ về lợi nhuận Hoà Phát năm 2027",
-      "link": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-hoa-phat-nam-2027-188261126212607123.chn",
-      "published": "Fri, 27 Nov 26 00:05:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Phó Chủ tịch UBCKNN: Chứng khoán Việt Nam sắp đón thay đổi quan trọng vào đầu năm 2027",
-      "link": "https://cafef.vn/pho-chu-tich-ubcknn-chung-khoan-viet-nam-sap-don-thay-doi-quan-trong-vao-dau-nam-2027-188261126162152687.chn",
-      "published": "Fri, 27 Nov 26 00:05:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Vietstock Weekly 30/11-04/12/2026: Điểm tựa lung lay",
+      "link": "http://vietstock.vn/2026/11/vietstock-weekly-3011-04122026-diem-tua-lung-lay-1636-1518860.htm",
+      "published": "Sun, 29 Nov 2026 18:00:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -417,10 +423,10 @@
       "published": "Thu, 26 Nov 2026 19:23:06 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Cổ phiếu HHP “lau sàn” 6 phiên liên tiếp, bốc hơi gần 50% thị giá trong 3 tuần",
-      "link": "http://vietstock.vn/2026/11/co-phieu-hhp-lau-san-6-phien-lien-tiep-boc-hoi-gan-50-thi-gia-trong-3-tuan-830-1518222.htm",
-      "published": "Thu, 26 Nov 2026 19:10:16 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Xu thế dòng tiền: Thị trường sẽ sớm vượt qua cú sốc thuế quan mới",
+      "link": "https://vneconomy.vn/xu-the-dong-tien-thi-truong-se-som-vuot-qua-cu-soc-thue-quan-moi.htm",
+      "published": "Sun, 29 Nov 2026 03:44:16 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -715,12 +721,6 @@
       "title": "8 ngân hàng muốn thành lập công ty con tại Trung tâm Tài chính quốc tế Việt Nam",
       "link": "https://vneconomy.vn/8-ngan-hang-muon-thanh-lap-cong-ty-con-tai-trung-tam-tai-chinh-quoc-te-viet-nam.htm",
       "published": "Wed, 25 Nov 2026 02:25:12 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Nasdaq quay đầu giảm vì áp lực bán cổ phiếu AI trở lại, giá dầu thô tăng hơn 2%",
-      "link": "https://vneconomy.vn/nasdaq-quay-dau-giam-vi-ap-luc-ban-co-phieu-ai-tro-lai-gia-dau-tho-tang-hon-2.htm",
-      "published": "Wed, 25 Nov 2026 01:24:04 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
