@@ -1,7 +1,19 @@
 {
-  "collected_at": "2026-11-28T21:37:26.563967+00:00",
+  "collected_at": "2026-11-29T02:52:04.730613+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "YeaH1 lấy ý kiến cổ đông liên quan đến vấn đề nhân sự",
+      "link": "https://cafef.vn/yeah1-lay-y-kien-co-dong-lien-quan-den-van-de-nhan-su-188261129085229624.chn",
+      "published": "Sun, 29 Nov 26 08:52:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Giá vàng hôm nay 29/11: Trụ vững trên ngưỡng 3.600 USD/ounce",
+      "link": "https://cafef.vn/gia-vang-hom-nay-29-11-tru-vung-tren-nguong-3600-usd-ounce-188261129085011612.chn",
+      "published": "Sun, 29 Nov 26 08:50:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "Vừa phát hành 160 tỷ đồng trái phiếu lãi suất 12%/năm, VESCO đối mặt áp lực tài chính ra sao?",
@@ -291,16 +303,10 @@
       "published": "Fri, 27 Nov 26 00:05:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Giám đốc Phân tích VPBankS: Định giá chứng khoán đang bị nén rất sâu, một cú hích có thể kích hoạt sóng tăng mới",
-      "link": "https://cafef.vn/giam-doc-phan-tich-vpbanks-dinh-gia-chung-khoan-dang-bi-nen-rat-sau-mot-cu-hich-co-the-kich-hoat-song-tang-moi-188261126174014482.chn",
-      "published": "Fri, 27 Nov 26 00:04:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "VN-Index giảm sâu hơn 6% từ đầu tháng, bộ đôi cổ phiếu này vẫn tăng giá bằng lần",
-      "link": "https://cafef.vn/vn-index-giam-sau-hon-6-tu-dau-thang-bo-doi-co-phieu-nay-van-tang-gia-bang-lan-18826112621532482.chn",
-      "published": "Fri, 27 Nov 26 00:02:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 30/11-04/12/2026",
+      "link": "http://vietstock.vn/2026/11/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-3011-04122026-585-1518861.htm",
+      "published": "Sun, 29 Nov 2026 07:30:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -417,10 +423,10 @@
       "published": "Thu, 26 Nov 2026 19:10:16 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Vietstock Daily 27/11/2026: Mây đen phủ bóng",
-      "link": "http://vietstock.vn/2026/11/vietstock-daily-27112026-may-den-phu-bong-1636-1518145.htm",
-      "published": "Thu, 26 Nov 2026 18:58:20 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "VN-Index hồi phục nhẹ nhưng cần thời gian xác nhận tính bền vững",
+      "link": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nhung-can-thoi-gian-xac-nhan-tinh-ben-vung.htm",
+      "published": "Sun, 29 Nov 2026 02:31:15 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -715,12 +721,6 @@
       "title": "Nasdaq quay đầu giảm vì áp lực bán cổ phiếu AI trở lại, giá dầu thô tăng hơn 2%",
       "link": "https://vneconomy.vn/nasdaq-quay-dau-giam-vi-ap-luc-ban-co-phieu-ai-tro-lai-gia-dau-tho-tang-hon-2.htm",
       "published": "Wed, 25 Nov 2026 01:24:04 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Áp lực thanh toán trái phiếu dồn vào tháng cuối năm, quy mô gần 56.000 tỷ đồng",
-      "link": "https://vneconomy.vn/ap-luc-thanh-toan-trai-phieu-don-vao-thang-cuoi-nam-quy-mo-gan-56000-ty-dong.htm",
-      "published": "Wed, 25 Nov 2026 00:47:14 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
