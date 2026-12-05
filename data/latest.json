@@ -1,7 +1,25 @@
 {
-  "collected_at": "2026-12-05T11:35:15.039268+00:00",
+  "collected_at": "2026-12-05T19:58:48.343488+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Chủ tịch Dragon Capital chỉ ra hai nguồn lực vốn nội gần 100 tỷ USD có thể giúp nâng đỡ thị trường chứng khoán",
+      "link": "https://cafef.vn/chu-tich-dragon-capital-chi-ra-hai-nguon-luc-von-noi-gan-100-ty-usd-co-the-giup-nang-do-thi-truong-chung-khoan-188261205100652093.chn",
+      "published": "Sun, 06 Dec 26 00:06:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Lịch chốt quyền cổ tức tuần 7-11/12: Cổ tức tiền mặt cao nhất 30%, một ông lớn chi gần 1.500 tỷ đồng",
+      "link": "https://cafef.vn/lich-chot-quyen-co-tuc-tuan-7-11-12-co-tuc-tien-mat-cao-nhat-30-mot-ong-lon-chi-gan-1500-ty-dong-188261205124948252.chn",
+      "published": "Sun, 06 Dec 26 00:04:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "\"Cá mập\" quy mô 22.000 tỷ đồng thua lỗ tháng thứ 3 liên tiếp",
+      "link": "https://cafef.vn/ca-map-quy-mo-22000-ty-dong-thua-lo-thang-thu-3-lien-tiep-188261204225226931.chn",
+      "published": "Sun, 06 Dec 26 00:04:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "Chứng khoán Bảo Minh bổ nhiệm Quyền Tổng Giám đốc",
@@ -285,22 +303,10 @@
       "published": "Fri, 04 Dec 26 00:01:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Cổ phiếu Vietnam Airlines bất ngờ \"nằm sàn\", vốn hoá bốc hơi 5.000 tỷ sau 1 ngày",
-      "link": "https://cafef.vn/co-phieu-vietnam-airlines-bat-ngo-nam-san-von-hoa-boc-hoi-5000-ty-sau-1-ngay-188261203205008108.chn",
-      "published": "Thu, 03 Dec 26 22:40:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Thị trường vốn Việt Nam: Nâng hạng thôi chưa đủ, cần củng cố niềm tin",
-      "link": "https://cafef.vn/thi-truong-von-viet-nam-nang-hang-thoi-chua-du-can-cung-co-niem-tin-188261203201901028.chn",
-      "published": "Thu, 03 Dec 26 20:37:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Bị hại đề nghị truy tìm dòng tiền, không tin Shark Thủy chỉ còn 2 tỷ đồng",
-      "link": "https://cafef.vn/bi-hai-de-nghi-truy-tim-dong-tien-khong-tin-shark-thuy-chi-con-2-ty-dong-18826120320213423.chn",
-      "published": "Thu, 03 Dec 26 20:36:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Nhóm ngân hàng tiếp sức giúp VN-Index ngừng rơi",
+      "link": "http://vietstock.vn/2026/12/nhom-ngan-hang-tiep-suc-giup-vn-index-ngung-roi-830-1521125.htm",
+      "published": "Sat, 05 Dec 2026 20:02:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -417,10 +423,16 @@
       "published": "Wed, 02 Dec 2026 18:17:00 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Nhịp đập Thị trường 02/12: Nhóm cổ phiếu tài chính gây sức ép lên chỉ số",
-      "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-0212-nhom-co-phieu-tai-chinh-gay-suc-ep-len-chi-so-1636-1519894.htm",
-      "published": "Wed, 02 Dec 2026 16:37:00 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "250 tỷ USD vốn hóa bốc hơi, thị trường tiền mã hoá vẫn đang “hoảng loạn tột độ”",
+      "link": "https://vneconomy.vn/250-ty-usd-von-hoa-boc-hoi-thi-truong-tien-ma-hoa-van-dang-hoang-loan-tot-do.htm",
+      "published": "Sat, 05 Dec 2026 12:05:25 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Dấu ấn kinh tế thế giới tuần 29/11-5/12/2026: Warren Buffett qua đời, kỳ vọng lãi suất Fed dịch chuyển, giá vàng phục hồi mạnh",
+      "link": "https://vneconomy.vn/dau-an-kinh-te-the-gioi-tuan-2911-5122026-warren-buffett-qua-doi-ky-vong-lai-suat-fed-dich-chuyen-gia-vang-phuc-hoi-manh.htm",
+      "published": "Sat, 05 Dec 2026 12:04:57 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -709,18 +721,6 @@
       "title": "Giá vàng bấp bênh mốc 3.600 USD/oz vì áp lực từ triển vọng lãi suất cao hơn lâu hơn",
       "link": "https://vneconomy.vn/gia-vang-bap-benh-moc-3600-usdoz-vi-ap-luc-tu-trien-vong-lai-suat-cao-hon-lau-hon.htm",
       "published": "Wed, 02 Dec 2026 01:30:47 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Cuộc đời Warren Buffett, nhà đầu tư huyền thoại vừa qua đời ở tuổi 96",
-      "link": "https://vneconomy.vn/cuoc-doi-warren-buffett-nha-dau-tu-huyen-thoai-vua-qua-doi-o-tuoi-96.htm",
-      "published": "Wed, 02 Dec 2026 00:58:32 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "VN-Index hồi phục mạnh, kỳ vọng chinh phục vùng 1700 điểm",
-      "link": "https://vneconomy.vn/vn-index-hoi-phuc-manh-ky-vong-chinh-phuc-vung-1700-diem.htm",
-      "published": "Tue, 01 Dec 2026 16:03:44 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
