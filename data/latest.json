@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-05T19:58:48.343488+00:00",
+  "collected_at": "2026-12-06T01:36:19.021372+00:00",
   "count": 170,
   "items": [
     {
@@ -304,6 +304,12 @@
     },
     {
       "source": "VietstockFinance",
+      "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 07-11/12/2026",
+      "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-07-11122026-585-1521099.htm",
+      "published": "Sun, 06 Dec 2026 07:30:00 +0700"
+    },
+    {
+      "source": "VietstockFinance",
       "title": "Nhóm ngân hàng tiếp sức giúp VN-Index ngừng rơi",
       "link": "http://vietstock.vn/2026/12/nhom-ngan-hang-tiep-suc-giup-vn-index-ngung-roi-830-1521125.htm",
       "published": "Sat, 05 Dec 2026 20:02:00 +0700"
@@ -417,10 +423,10 @@
       "published": "Wed, 02 Dec 2026 19:01:02 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Vietstock Daily 03/12/2026: Dòng tiền dè dặt",
-      "link": "http://vietstock.vn/2026/12/vietstock-daily-03122026-dong-tien-de-dat-1636-1520066.htm",
-      "published": "Wed, 02 Dec 2026 18:17:00 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "[Interactive]: Toàn cảnh kinh tế Việt Nam 11 tháng năm 2026",
+      "link": "https://vneconomy.vn/interactive-toan-canh-kinh-te-viet-nam-11-thang-nam-2026.htm",
+      "published": "Sat, 05 Dec 2026 23:00:00 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -715,12 +721,6 @@
       "title": "Chứng khoán Mỹ “xanh” phiên đầu tháng, giá dầu thô tăng gần 5%",
       "link": "https://vneconomy.vn/chung-khoan-my-xanh-phien-dau-thang-gia-dau-tho-tang-gan-5.htm",
       "published": "Wed, 02 Dec 2026 02:01:35 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Giá vàng bấp bênh mốc 3.600 USD/oz vì áp lực từ triển vọng lãi suất cao hơn lâu hơn",
-      "link": "https://vneconomy.vn/gia-vang-bap-benh-moc-3600-usdoz-vi-ap-luc-tu-trien-vong-lai-suat-cao-hon-lau-hon.htm",
-      "published": "Wed, 02 Dec 2026 01:30:47 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
