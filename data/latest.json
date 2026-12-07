@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-06T18:39:41.731497+00:00",
+  "collected_at": "2026-12-07T01:01:33.485179+00:00",
   "count": 170,
   "items": [
     {
@@ -304,6 +304,12 @@
     },
     {
       "source": "VietstockFinance",
+      "title": "07/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "link": "http://vietstock.vn/2026/12/0712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1521181.htm",
+      "published": "Mon, 07 Dec 2026 06:02:00 +0700"
+    },
+    {
+      "source": "VietstockFinance",
       "title": "VCR, HSL, DCL giảm sàn nhiều phiên liên tiếp",
       "link": "http://vietstock.vn/2026/12/vcr-hsl-dcl-giam-san-nhieu-phien-lien-tiep-830-1521182.htm",
       "published": "Sun, 06 Dec 2026 23:17:17 +0700"
@@ -417,10 +423,10 @@
       "published": "Thu, 03 Dec 2026 10:00:00 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Top cổ phiếu đáng chú ý đầu phiên 03/12",
-      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-0312-830-1520126.htm",
-      "published": "Thu, 03 Dec 2026 08:00:00 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Cuộc họp Fed thử thách đà phục hồi của giá vàng trong tuần này",
+      "link": "https://vneconomy.vn/cuoc-hop-fed-thu-thach-da-phuc-hoi-cua-gia-vang-trong-tuan-nay.htm",
+      "published": "Mon, 07 Dec 2026 00:34:26 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -715,12 +721,6 @@
       "title": "Thị trường trái phiếu Mỹ phát tín hiệu cảnh báo mới về cơn sốt AI",
       "link": "https://vneconomy.vn/thi-truong-trai-phieu-my-phat-tin-hieu-canh-bao-moi-ve-con-sot-ai.htm",
       "published": "Wed, 02 Dec 2026 08:14:26 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Áp lực thanh khoản có thể gia tăng trong tháng 12",
-      "link": "https://vneconomy.vn/ap-luc-thanh-khoan-co-the-gia-tang-trong-thang-12.htm",
-      "published": "Wed, 02 Dec 2026 07:00:00 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
