@@ -1,3 +1,3 @@
-# Tin LPB — cập nhật 2026-12-17T03:04:35.067373+00:00
+# Tin LPB — cập nhật 2026-12-17T10:48:58.399798+00:00
 
-(Không có tin mới)
+LPB - LPB, STB, MSB xuất hiện loạt giao dịch thỏa thuận nghìn tỷ đồng (https://vnbusiness.vn//lpb-stb-msb-xuat-hien-loat-giao-dich-thoa-thuan-nghin-ty-dong.html)
