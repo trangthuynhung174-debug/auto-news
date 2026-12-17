@@ -1,7 +1,37 @@
 {
-  "collected_at": "2026-12-16T22:55:40.672633+00:00",
+  "collected_at": "2026-12-17T03:04:34.916965+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "FPT báo tin vui từ \"cỗ máy kiếm tiền\" mới",
+      "link": "https://cafef.vn/fpt-bao-tin-vui-tu-co-may-kiem-tien-moi-18826121709021018.chn",
+      "published": "Thu, 17 Dec 26 09:04:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Cuộc chuyển dịch mô hình kinh doanh của SHS: Từ công ty chứng khoán truyền thống đến định chế quản lý tài sản toàn diện",
+      "link": "https://cafef.vn/cuoc-chuyen-dich-mo-hinh-kinh-doanh-cua-shs-tu-cong-ty-chung-khoan-truyen-thong-den-dinh-che-quan-ly-tai-san-toan-dien-188261217085309687.chn",
+      "published": "Thu, 17 Dec 26 09:00:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Công ty đứng sau tòa tháp Trump 86 tầng tại Hà Nội đang tuyển người, có vị trí phải tốt nghiệp 1 trong 2 trường đại học này",
+      "link": "https://cafef.vn/cong-ty-dung-sau-toa-thap-trump-86-tang-tai-ha-noi-dang-tuyen-nguoi-co-vi-tri-phai-tot-nghiep-1-trong-2-truong-dai-hoc-nay-188261216161718364.chn",
+      "published": "Thu, 17 Dec 26 08:15:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "HD Securities lập kỷ lục IPO 5 năm, hút hơn 16.000 tỷ đồng đăng ký mua",
+      "link": "https://cafef.vn/hd-securities-lap-ky-luc-ipo-5-nam-hut-hon-16000-ty-dong-dang-ky-mua-188261217074246081.chn",
+      "published": "Thu, 17 Dec 26 08:02:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "CEO quỹ ngoại quy mô 21.000 tỷ ví chứng khoán Việt Nam như chai tương cà chờ bật nắp",
+      "link": "https://cafef.vn/ceo-quy-ngoai-quy-mo-21000-ty-vi-chung-khoan-viet-nam-nhu-chai-tuong-ca-cho-bat-nap-188261216230431685.chn",
+      "published": "Thu, 17 Dec 26 06:03:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "Cổ phiếu Vingroup “gánh còng lưng”, VN-Index vẫn mất 127 điểm, một chỉ số khiến có thể khiến NĐT giật mình",
@@ -273,34 +303,16 @@
       "published": "Tue, 15 Dec 26 16:50:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Dưới sự chứng kiến của Tổng Bí thư, Chủ tịch nước, DN “kỳ lân” đầu tiên của Việt Nam 'bắt tay' với Nasdaq",
-      "link": "https://cafef.vn/duoi-su-chung-kien-cua-tong-bi-thu-chu-tich-nuoc-dn-ky-lan-dau-tien-cua-viet-nam-bat-tay-voi-nasdaq-188261215164417705.chn",
-      "published": "Tue, 15 Dec 26 16:44:03 +0700"
+      "source": "VietstockFinance",
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 17/12",
+      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-1712-830-1524494.htm",
+      "published": "Thu, 17 Dec 2026 08:00:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Tự doanh CTCK bán ròng hơn 200 tỷ, tâm điểm là một \"đại gia\" cảng biển",
-      "link": "https://cafef.vn/tu-doanh-ctck-ban-rong-hon-200-ty-tam-diem-la-mot-dai-gia-cang-bien-188261215163801524.chn",
-      "published": "Tue, 15 Dec 26 16:37:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Saigontel giải thể 4 công ty con và 1 công ty liên kết",
-      "link": "https://cafef.vn/saigontel-giai-the-4-cong-ty-con-va-1-cong-ty-lien-ket-188261215154614406.chn",
-      "published": "Tue, 15 Dec 26 16:04:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Chứng khoán Kafi chuẩn bị phát hành 200 tỷ đồng trái phiếu",
-      "link": "https://cafef.vn/chung-khoan-kafi-chuan-bi-phat-hanh-200-ty-dong-trai-phieu-188261215154654952.chn",
-      "published": "Tue, 15 Dec 26 16:03:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Phiên 15/12: Khối ngoại bất ngờ mua ròng hơn trăm tỷ đồng, ngược chiều \"xả\" mạnh một cổ phiếu ngân hàng",
-      "link": "https://cafef.vn/phien-15-12-khoi-ngoai-bat-ngo-mua-rong-hon-tram-ty-dong-nguoc-chieu-xa-manh-mot-co-phieu-ngan-hang-188261215155417291.chn",
-      "published": "Tue, 15 Dec 26 15:55:00 +0700"
+      "source": "VietstockFinance",
+      "title": "17/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "link": "http://vietstock.vn/2026/12/1712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524559.htm",
+      "published": "Thu, 17 Dec 2026 06:00:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -411,16 +423,16 @@
       "published": "Tue, 15 Dec 2026 06:00:00 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Theo dấu dòng tiền cá mập 14/12: Tự doanh gom 750 tỷ đồng GEE, khối ngoại xả mạnh HDB",
-      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1412-tu-doanh-gom-750-ty-dong-gee-khoi-ngoai-xa-manh-hdb-830-1523749.htm",
-      "published": "Mon, 14 Dec 2026 19:19:33 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Dow Jones hồi phục sau chuỗi 5 phiên giảm liên tiếp, giá dầu tăng 3%",
+      "link": "https://vneconomy.vn/dow-jones-hoi-phuc-sau-chuoi-5-phien-giam-lien-tiep-gia-dau-tang-3.htm",
+      "published": "Thu, 17 Dec 2026 01:24:27 GMT"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Vietstock Daily 15/12/2026: Cần thêm lực vượt cản?",
-      "link": "http://vietstock.vn/2026/12/vietstock-daily-15122026-can-them-luc-vuot-can-1636-1523715.htm",
-      "published": "Mon, 14 Dec 2026 18:08:23 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Giá vàng giảm xuống mức thấp nhất hai tuần dưới áp lực từ đồng USD tăng mạnh",
+      "link": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-hai-tuan-duoi-ap-luc-tu-dong-usd-tang-manh.htm",
+      "published": "Thu, 17 Dec 2026 00:37:24 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -711,16 +723,10 @@
       "published": "Sun, 13 Dec 2026 03:32:12 GMT"
     },
     {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Xu thế dòng tiền: Thị trường thiếu động lực trong ngắn hạn",
-      "link": "https://vneconomy.vn/xu-the-dong-tien-thi-truong-thieu-dong-luc-trong-ngan-han.htm",
-      "published": "Sun, 13 Dec 2026 03:31:51 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Mức định giá rẻ kỷ lục hiện nay đang phản ánh lợi nhuận suy yếu trong các quý tới?",
-      "link": "https://vneconomy.vn/muc-dinh-gia-re-ky-luc-hien-nay-dang-phan-anh-loi-nhuan-suy-yeu-trong-cac-quy-toi.htm",
-      "published": "Sun, 13 Dec 2026 02:33:10 GMT"
+      "source": "VnBusiness - Chứng khoán",
+      "title": "Dòng vốn Thái Lan và sức hút của những thương hiệu Việt",
+      "link": "https://vnbusiness.vn//dong-von-thai-lan-va-suc-hut-cua-nhung-thuong-hieu-viet.html",
+      "published": "Thu, 17 Dec 2026 01:04:30 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
@@ -1015,12 +1021,6 @@
       "title": "Dòng tiền lớn đang định hình cuộc chơi trên thị trường chứng khoán?",
       "link": "https://vnbusiness.vn//dong-tien-lon-dang-dinh-hinh-cuoc-choi-tren-thi-truong-chung-khoan.html",
       "published": "Wed, 02 Dec 2026 02:23:53 GMT"
-    },
-    {
-      "source": "VnBusiness - Chứng khoán",
-      "title": "VN-Index lấy lại mốc 1.670 điểm, cổ phiếu họ Vin và ngân hàng dẫn sóng",
-      "link": "https://vnbusiness.vn//vn-index-lay-lai-moc-1670-diem-co-phieu-ho-vin-va-ngan-hang-dan-song.html",
-      "published": "Tue, 01 Dec 2026 08:38:52 GMT"
     }
   ]
 }
