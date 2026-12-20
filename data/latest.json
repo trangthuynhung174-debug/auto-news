@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-19T22:50:07.207295+00:00",
+  "collected_at": "2026-12-20T01:43:04.835856+00:00",
   "count": 170,
   "items": [
     {
@@ -304,14 +304,20 @@
     },
     {
       "source": "VietstockFinance",
-      "title": "DCL dứt chuỗi giảm sàn",
-      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
-      "published": "Sat, 19 Dec 2026 20:30:00 +0700"
+      "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 21-25/12/2026",
+      "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-21-25122026-585-1525570.htm",
+      "published": "Sun, 20 Dec 2026 07:30:00 +0700"
     },
     {
       "source": "VietstockFinance",
       "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
       "link": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
+      "published": "Sat, 19 Dec 2026 20:30:00 +0700"
+    },
+    {
+      "source": "VietstockFinance",
+      "title": "DCL dứt chuỗi giảm sàn",
+      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
       "published": "Sat, 19 Dec 2026 20:30:00 +0700"
     },
     {
@@ -415,12 +421,6 @@
       "title": "17/12: Đọc gì trước giờ giao dịch chứng khoán?",
       "link": "http://vietstock.vn/2026/12/1712-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1524559.htm",
       "published": "Thu, 17 Dec 2026 06:00:00 +0700"
-    },
-    {
-      "source": "VietstockFinance",
-      "title": "Theo dấu dòng tiền cá mập 16/12: Tự doanh, khối ngoại cùng bán ròng trong ngày dòng tiền heo hút",
-      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1612-tu-doanh-khoi-ngoai-cung-ban-rong-trong-ngay-dong-tien-heo-hut-830-1524534.htm",
-      "published": "Wed, 16 Dec 2026 19:26:21 +0700"
     },
     {
       "source": "VnEconomy - Chứng khoán",
