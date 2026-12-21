@@ -1,7 +1,37 @@
 {
-  "collected_at": "2026-12-21T12:41:23.263708+00:00",
+  "collected_at": "2026-12-21T21:29:40.981754+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
+      "link": "https://cafef.vn/ctck-du-bao-bat-ngo-ve-loi-nhuan-vietcombank-nam-2027-18826122122084212.chn",
+      "published": "Tue, 22 Dec 26 00:10:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Sản lượng điện tiếp tục tăng, vì sao một \"đại gia\" có thể hụt gần 2.000 tỷ đồng lợi nhuận chỉ sau một năm?",
+      "link": "https://cafef.vn/san-luong-dien-tiep-tuc-tang-vi-sao-mot-dai-gia-co-the-hut-gan-2000-ty-dong-loi-nhuan-chi-sau-mot-nam-188261221224708611.chn",
+      "published": "Tue, 22 Dec 26 00:04:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Một cổ phiếu ngân hàng \"tím lịm\" vượt đỉnh lịch sử",
+      "link": "https://cafef.vn/mot-co-phieu-ngan-hang-tim-lim-vuot-dinh-lich-su-18826122122060177.chn",
+      "published": "Tue, 22 Dec 26 00:03:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Lần theo dấu chân \"cá mập\", lộ diện 8 cổ phiếu đang hút mạnh dòng tiền",
+      "link": "https://cafef.vn/lan-theo-dau-chan-ca-map-lo-dien-8-co-phieu-dang-hut-manh-dong-tien-1882612212206438.chn",
+      "published": "Tue, 22 Dec 26 00:01:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Vietravel Airlines đổi tên, muốn đổi, huỷ vé làm thế nào?",
+      "link": "https://cafef.vn/vietravel-airlines-doi-ten-muon-doi-huy-ve-lam-the-nao-188261221220737702.chn",
+      "published": "Mon, 21 Dec 26 22:48:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "Tự doanh CTCK âm thầm gom hơn 1.000 tỷ đồng tại bộ đôi cổ phiếu chỉ trong 2 phiên",
@@ -273,34 +303,16 @@
       "published": "Sat, 19 Dec 26 16:27:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Lý do nhiều doanh nghiệp kéo dài đăng ký mua cổ phiếu",
-      "link": "https://cafef.vn/ly-do-nhieu-doanh-nghiep-keo-dai-dang-ky-mua-co-phieu-188261219162621422.chn",
-      "published": "Sat, 19 Dec 26 16:26:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Dòng tiền phân hóa ở nhóm chứng khoán, bất động sản",
+      "link": "http://vietstock.vn/2026/12/dong-tien-phan-hoa-o-nhom-chung-khoan-bat-dong-san-830-1525901.htm",
+      "published": "Mon, 21 Dec 2026 20:30:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Vì sao lùi khai thác sân bay Long Thành đến tháng 10/2027?",
-      "link": "https://cafef.vn/vi-sao-lui-khai-thac-san-bay-long-thanh-den-thang-10-2027-188261219102747393.chn",
-      "published": "Sat, 19 Dec 26 10:59:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "SAM Holdings đón cổ đông lớn mới",
-      "link": "https://cafef.vn/sam-holdings-don-co-dong-lon-moi-188261219090622113.chn",
-      "published": "Sat, 19 Dec 26 10:11:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Becamex Group chốt quyền phát hành gần 145 triệu cổ phiếu trả cổ tức",
-      "link": "https://cafef.vn/becamex-group-chot-quyen-phat-hanh-gan-145-trieu-co-phieu-tra-co-tuc-188261219090519849.chn",
-      "published": "Sat, 19 Dec 26 10:09:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Vietnam Airlines thuê thêm 2 máy bay, bổ sung 90.000 ghế dịp Tết Nguyên đán",
-      "link": "https://cafef.vn/vietnam-airlines-thue-them-2-may-bay-bo-sung-90000-ghe-dip-tet-nguyen-dan-188261219090817137.chn",
-      "published": "Sat, 19 Dec 26 09:10:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Theo dấu dòng tiền cá mập 21/12: Khối ngoại, tự doanh cùng bán ròng",
+      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2112-khoi-ngoai-tu-doanh-cung-ban-rong-830-1526085.htm",
+      "published": "Mon, 21 Dec 2026 19:25:04 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -411,16 +423,16 @@
       "published": "Fri, 18 Dec 2026 17:22:00 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Phân tích kỹ thuật phiên chiều 18/12: Diễn biến trái chiều",
-      "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-1812-dien-bien-trai-chieu-585-1525236.htm",
-      "published": "Fri, 18 Dec 2026 13:02:15 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
+      "link": "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm",
+      "published": "Mon, 21 Dec 2026 14:39:28 GMT"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Dược Cửu Long bất ngờ tím trần, khớp lệnh 16 triệu cp sau 21 phiên ‘lau sàn’",
-      "link": "http://vietstock.vn/2026/12/duoc-cuu-long-bat-ngo-tim-tran-khop-lenh-16-trieu-cp-sau-21-phien-8216lau-san8217-830-1525229.htm",
-      "published": "Fri, 18 Dec 2026 12:21:55 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
+      "link": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm",
+      "published": "Mon, 21 Dec 2026 14:38:25 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -709,18 +721,6 @@
       "title": "Kỷ lục 9,6 tỷ USD tiền mã hoá bị đánh cắp trong năm 2026",
       "link": "https://vneconomy.vn/ky-luc-96-ty-usd-tien-ma-hoa-bi-danh-cap-trong-nam-2026.htm",
       "published": "Wed, 16 Dec 2026 03:00:52 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Ngân hàng Trung ương Australia bán gần một nửa dự trữ vàng",
-      "link": "https://vneconomy.vn/ngan-hang-trung-uong-australia-ban-gan-mot-nua-du-tru-vang.htm",
-      "published": "Wed, 16 Dec 2026 02:55:31 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Chứng khoán Mỹ sụt mạnh vì cổ phiếu Nvidia tiếp tục bị xả, giá dầu thô thấp nhất 4 tháng",
-      "link": "https://vneconomy.vn/chung-khoan-my-sut-manh-vi-co-phieu-nvidia-tiep-tuc-bi-xa-gia-dau-tho-thap-nhat-4-thang.htm",
-      "published": "Wed, 16 Dec 2026 01:42:54 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
