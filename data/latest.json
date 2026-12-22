@@ -1,7 +1,19 @@
 {
-  "collected_at": "2026-12-21T21:29:40.981754+00:00",
+  "collected_at": "2026-12-22T03:04:28.651343+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Cổ phiếu vừa tăng 763% bất ngờ \"rơi tự do\", một cổ đông lớn đã kịp bán sạch vốn",
+      "link": "https://cafef.vn/co-phieu-vua-tang-763-bat-ngo-roi-tu-do-mot-co-dong-lon-da-kip-ban-sach-von-18826122208013243.chn",
+      "published": "Tue, 22 Dec 26 08:15:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Cổ phiếu sàn HNX chuyển sang HoSE: Chỉ số VN-Index có tăng mạnh?",
+      "link": "https://cafef.vn/co-phieu-san-hnx-chuyen-sang-hose-chi-so-vn-index-co-tang-manh-188261222075805501.chn",
+      "published": "Tue, 22 Dec 26 07:57:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "CTCK dự báo bất ngờ về lợi nhuận Vietcombank năm 2027",
@@ -291,16 +303,28 @@
       "published": "Sat, 19 Dec 26 18:49:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Giá vàng hôm nay 19/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Mất mốc đỉnh tuần",
-      "link": "https://cafef.vn/gia-vang-hom-nay-19-12-tai-sjc-pnj-bao-tin-manh-hai-phu-quy-va-mi-hong-mat-moc-dinh-tuan-188261219105420495.chn",
-      "published": "Sat, 19 Dec 26 18:48:00 +0700"
+      "source": "VietstockFinance",
+      "title": "VNM - Dư địa tăng trưởng giữa áp lực chi phí và cạnh tranh (Kỳ 1)",
+      "link": "http://vietstock.vn/2026/12/vnm-du-dia-tang-truong-giua-ap-luc-chi-phi-va-canh-tranh-ky-1-582-1524319.htm",
+      "published": "Tue, 22 Dec 2026 09:28:58 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Bộ Công an đề nghị quy định kiểm soát số lượng người Việt vào casino",
-      "link": "https://cafef.vn/bo-cong-an-de-nghi-quy-dinh-kiem-soat-so-luong-nguoi-viet-vao-casino-188261219162729591.chn",
-      "published": "Sat, 19 Dec 26 16:27:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Thị trường có đang phản ánh đúng triển vọng doanh nghiệp?",
+      "link": "http://vietstock.vn/2026/12/thi-truong-co-dang-phan-anh-dung-trien-vong-doanh-nghiep-830-1525801.htm",
+      "published": "Tue, 22 Dec 2026 09:02:00 +0700"
+    },
+    {
+      "source": "VietstockFinance",
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 22/12",
+      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2212-830-1526120.htm",
+      "published": "Tue, 22 Dec 2026 08:00:00 +0700"
+    },
+    {
+      "source": "VietstockFinance",
+      "title": "22/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "link": "http://vietstock.vn/2026/12/2212-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526121.htm",
+      "published": "Tue, 22 Dec 2026 06:00:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -382,14 +406,14 @@
     },
     {
       "source": "VietstockFinance",
-      "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
-      "link": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
+      "title": "DCL dứt chuỗi giảm sàn",
+      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
       "published": "Sat, 19 Dec 2026 20:30:00 +0700"
     },
     {
       "source": "VietstockFinance",
-      "title": "DCL dứt chuỗi giảm sàn",
-      "link": "http://vietstock.vn/2026/12/dcl-dut-chuoi-giam-san-830-1525601.htm",
+      "title": "Tuần 14-18/12: Cổ phiếu trụ tác động trái chiều lên VN-Index, HNX-Index ngược dòng nhờ ba cái tên",
+      "link": "http://vietstock.vn/2026/12/tuan-14-1812-co-phieu-tru-tac-dong-trai-chieu-len-vn-index-hnx-index-nguoc-dong-nho-ba-cai-ten-830-1525595.htm",
       "published": "Sat, 19 Dec 2026 20:30:00 +0700"
     },
     {
@@ -399,28 +423,22 @@
       "published": "Sat, 19 Dec 2026 11:23:04 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Theo dấu dòng tiền cá mập 18/12: Khối ngoại cơ cấu nhóm ngân hàng, tự doanh gom mạnh STB và MCH",
-      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-1812-khoi-ngoai-co-cau-nhom-ngan-hang-tu-doanh-gom-manh-stb-va-mch-830-1525439.htm",
-      "published": "Fri, 18 Dec 2026 19:03:00 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
+      "link": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm",
+      "published": "Tue, 22 Dec 2026 01:56:23 GMT"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Chứng khoán Tuần 14-18/12/2026: Thiếu vắng điểm tựa",
-      "link": "http://vietstock.vn/2026/12/chung-khoan-tuan-14-18122026-thieu-vang-diem-tua-1636-1525384.htm",
-      "published": "Fri, 18 Dec 2026 18:17:00 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
+      "link": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm",
+      "published": "Tue, 22 Dec 2026 01:41:25 GMT"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Hơn 5,700 tỷ đồng giao dịch thỏa thuận cổ phiếu STB chỉ sau 5 phiên",
-      "link": "http://vietstock.vn/2026/12/hon-5700-ty-dong-giao-dich-thoa-thuan-co-phieu-stb-chi-sau-5-phien-830-1525316.htm",
-      "published": "Fri, 18 Dec 2026 17:26:26 +0700"
-    },
-    {
-      "source": "VietstockFinance",
-      "title": "Nhịp đập Thị trường 18/12: Áp lực bán phiên chiều gia tăng, VN-Index lui về mốc 1,643 điểm",
-      "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-1812-ap-luc-ban-phien-chieu-gia-tang-vn-index-lui-ve-moc-1643-diem-1636-1525183.htm",
-      "published": "Fri, 18 Dec 2026 17:22:00 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Vàng sụt giá trong lúc chờ báo cáo lạm phát Mỹ, SPDR Gold Trust bán ròng",
+      "link": "https://vneconomy.vn/vang-sut-gia-trong-luc-cho-bao-cao-lam-phat-my-spdr-gold-trust-ban-rong.htm",
+      "published": "Tue, 22 Dec 2026 00:36:36 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -705,22 +723,10 @@
       "published": "Wed, 16 Dec 2026 05:02:44 GMT"
     },
     {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "CEO PYN Fund Management: Tiềm năng gia tăng giá trị được tích lũy dần, đến thời điểm sẽ bùng nổ",
-      "link": "https://vneconomy.vn/ceo-pyn-fund-management-tiem-nang-gia-tang-gia-tri-duoc-tich-luy-dan-den-thoi-diem-se-bung-no.htm",
-      "published": "Wed, 16 Dec 2026 04:29:01 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Dòng vốn ETF đổ mạnh vào cổ phiếu Mỹ ngay khi Fed tăng lãi suất",
-      "link": "https://vneconomy.vn/dong-von-etf-do-manh-vao-co-phieu-my-ngay-khi-fed-tang-lai-suat.htm",
-      "published": "Wed, 16 Dec 2026 03:19:02 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Kỷ lục 9,6 tỷ USD tiền mã hoá bị đánh cắp trong năm 2026",
-      "link": "https://vneconomy.vn/ky-luc-96-ty-usd-tien-ma-hoa-bi-danh-cap-trong-nam-2026.htm",
-      "published": "Wed, 16 Dec 2026 03:00:52 GMT"
+      "source": "VnBusiness - Chứng khoán",
+      "title": "Cơ cấu vốn Nhà nước: Những thương vụ lớn nào sẽ xuất hiện năm 2027?",
+      "link": "https://vnbusiness.vn//co-cau-von-nha-nuoc-nhung-thuong-vu-lon-nao-se-xuat-hien-nam-2027.html",
+      "published": "Tue, 22 Dec 2026 00:34:19 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
@@ -1015,12 +1021,6 @@
       "title": "Hai nhà đầu tư lớn rót gần 80% vốn vào đợt phát hành 17.800 tỷ đồng của Vietcombank",
       "link": "https://vnbusiness.vn//hai-nha-dau-tu-lon-rot-gan-80-von-vao-dot-phat-hanh-17800-ty-dong-cua-vietcombank.html",
       "published": "Mon, 07 Dec 2026 03:36:44 GMT"
-    },
-    {
-      "source": "VnBusiness - Chứng khoán",
-      "title": "IPO hàng nghìn tỷ đồng: Dòng tiền chảy về doanh nghiệp, giá trị ở lại đâu?",
-      "link": "https://vnbusiness.vn//ipo-hang-nghin-ty-dong-dong-tien-chay-ve-doanh-nghiep-gia-tri-o-lai-dau.html",
-      "published": "Mon, 07 Dec 2026 01:09:16 GMT"
     }
   ]
 }
