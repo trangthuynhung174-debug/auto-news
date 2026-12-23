@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-23T19:48:09.309969+00:00",
+  "collected_at": "2026-12-23T23:59:10.289966+00:00",
   "count": 170,
   "items": [
     {
@@ -304,6 +304,12 @@
     },
     {
       "source": "VietstockFinance",
+      "title": "24/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "link": "http://vietstock.vn/2026/12/2412-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1526889.htm",
+      "published": "Thu, 24 Dec 2026 06:00:00 +0700"
+    },
+    {
+      "source": "VietstockFinance",
       "title": "Theo dấu dòng tiền cá mập 23/12: Tự doanh mua ròng phiên thứ tư liên tiếp, dồn lực vào GMD",
       "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2312-tu-doanh-mua-rong-phien-thu-tu-lien-tiep-don-luc-vao-gmd-830-1526868.htm",
       "published": "Wed, 23 Dec 2026 19:17:00 +0700"
@@ -415,12 +421,6 @@
       "title": "Nhịp đập Thị trường 21/12: VN-Index tiếp tục lao dốc, khối ngoại quay lại bán ròng nhóm Large Cap",
       "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-2112-vn-index-tiep-tuc-lao-doc-khoi-ngoai-quay-lai-ban-rong-nhom-large-cap-1636-1525728.htm",
       "published": "Mon, 21 Dec 2026 16:47:00 +0700"
-    },
-    {
-      "source": "VietstockFinance",
-      "title": "Phân tích kỹ thuật phiên chiều 21/12: Tiếp tục suy yếu",
-      "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-phien-chieu-2112-tiep-tuc-suy-yeu-585-1525780.htm",
-      "published": "Mon, 21 Dec 2026 13:05:55 +0700"
     },
     {
       "source": "VnEconomy - Chứng khoán",
