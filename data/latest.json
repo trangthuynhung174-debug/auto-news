@@ -1,7 +1,19 @@
 {
-  "collected_at": "2026-12-24T23:57:12.545305+00:00",
+  "collected_at": "2026-12-25T05:29:51.946094+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "\"Kho báu\" lớn nhất Đông Nam Á được hai tỷ phú Phạm Nhật Vượng và Trần Đình Long quan tâm có diễn biến mới",
+      "link": "https://cafef.vn/kho-bau-lon-nhat-dong-nam-a-duoc-hai-ty-phu-pham-nhat-vuong-va-tran-dinh-long-quan-tam-co-dien-bien-moi-188261225111729917.chn",
+      "published": "Fri, 25 Dec 26 11:17:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Giá vàng bạc 25/12: SJC, Phú Quý, Bảo Tín Mạnh Hải, Doji tăng rất mạnh, giá bạc vượt 42,3 triệu đồng/kg",
+      "link": "https://cafef.vn/gia-vang-bac-25-12-sjc-phu-quy-bao-tin-manh-hai-doji-tang-rat-manh-gia-bac-vuot-423-trieu-dong-kg-188261225095333616.chn",
+      "published": "Fri, 25 Dec 26 10:19:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "Công ty quản lý quỹ chứng khoán Việt Nam dùng AI thay thế 100% nhân sự một vị trí",
@@ -291,16 +303,10 @@
       "published": "Wed, 23 Dec 26 15:33:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "CEO Sơn Kim Capital: Nhà đầu tư bất động sản hiện muốn rút ngắn thời gian cấp vốn từ 7-20 năm xuống còn 3-5 năm",
-      "link": "https://cafef.vn/ceo-son-kim-capital-nha-dau-tu-bat-dong-san-hien-muon-rut-ngan-thoi-gian-cap-von-tu-7-20-nam-xuong-con-3-5-nam-188261223153247416.chn",
-      "published": "Wed, 23 Dec 26 15:32:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Việt Nam đón thành công \"quái vật biển\" dài gần 400m, lớn bậc nhất thế giới",
-      "link": "https://cafef.vn/viet-nam-don-thanh-cong-quai-vat-bien-dai-gan-400m-lon-bac-nhat-the-gioi-188261223134029097.chn",
-      "published": "Wed, 23 Dec 26 13:40:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Top cổ phiếu đáng chú ý đầu phiên 25/12",
+      "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2512-830-1527124.htm",
+      "published": "Fri, 25 Dec 2026 08:00:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -417,10 +423,40 @@
       "published": "Tue, 22 Dec 2026 19:42:38 +0700"
     },
     {
-      "source": "VietstockFinance",
-      "title": "Theo dấu dòng tiền cá mập 22/12: Tự doanh mạnh tay mua ròng HCM, FRT, MWG, TCB",
-      "link": "http://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2212-tu-doanh-manh-tay-mua-rong-hcm-frt-mwg-tcb-830-1526467.htm",
-      "published": "Tue, 22 Dec 2026 19:26:08 +0700"
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Lợi nhuận ngành xây dựng: Cổ phiếu nào dẫn đầu tăng trưởng?",
+      "link": "https://vneconomy.vn/loi-nhuan-nganh-xay-dung-co-phieu-nao-dan-dau-tang-truong.htm",
+      "published": "Fri, 25 Dec 2026 03:17:51 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Ước tính lợi nhuận 13 ngân hàng tăng 15,3% trong quý 4/2026, nhóm thương mại cổ phần dẫn dắt",
+      "link": "https://vneconomy.vn/uoc-tinh-loi-nhuan-13-ngan-hang-tang-153-trong-quy-42026-nhom-thuong-mai-co-phan-dan-dat.htm",
+      "published": "Fri, 25 Dec 2026 02:04:20 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Chứng khoán Mỹ “xanh” trước đêm Giáng sinh, giá dầu đã tăng hơn 40% từ đầu năm",
+      "link": "https://vneconomy.vn/chung-khoan-my-xanh-truoc-dem-giang-sinh-gia-dau-da-tang-hon-40-tu-dau-nam.htm",
+      "published": "Fri, 25 Dec 2026 01:49:57 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Giá vàng giảm ba tuần liên tiếp",
+      "link": "https://vneconomy.vn/gia-vang-giam-ba-tuan-lien-tiep.htm",
+      "published": "Fri, 25 Dec 2026 00:49:28 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Mất mốc 1600, rủi ro VN-Index điều chỉnh về 1500 điểm?",
+      "link": "https://vneconomy.vn/mat-moc-1600-rui-ro-vn-index-dieu-chinh-ve-1500-diem.htm",
+      "published": "Fri, 25 Dec 2026 00:37:32 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Khối ngoại bất ngờ gom hàng",
+      "link": "https://vneconomy.vn/khoi-ngoai-bat-ngo-gom-hang.htm",
+      "published": "Fri, 25 Dec 2026 00:37:10 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -687,40 +723,10 @@
       "published": "Tue, 22 Dec 2026 04:30:06 GMT"
     },
     {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Dự báo 2027: Lợi nhuận doanh nghiệp tăng 13,1%, VN-Index có thể quay lại 1900 điểm trong nửa cuối năm",
-      "link": "https://vneconomy.vn/du-bao-2027-loi-nhuan-doanh-nghiep-tang-131-vn-index-co-the-quay-lai-1900-diem-trong-nua-cuoi-nam.htm",
-      "published": "Tue, 22 Dec 2026 03:28:50 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Chứng khoán Mỹ tăng bốn phiên liên tiếp, giá dầu giữ đà đi lên",
-      "link": "https://vneconomy.vn/chung-khoan-my-tang-bon-phien-lien-tiep-gia-dau-giu-da-di-len.htm",
-      "published": "Tue, 22 Dec 2026 01:56:23 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Cổ phiếu công nghệ Mỹ đã thực sự thoát hiểm hay chưa?",
-      "link": "https://vneconomy.vn/co-phieu-cong-nghe-my-da-thuc-su-thoat-hiem-hay-chua.htm",
-      "published": "Tue, 22 Dec 2026 01:41:25 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Vàng sụt giá trong lúc chờ báo cáo lạm phát Mỹ, SPDR Gold Trust bán ròng",
-      "link": "https://vneconomy.vn/vang-sut-gia-trong-luc-cho-bao-cao-lam-phat-my-spdr-gold-trust-ban-rong.htm",
-      "published": "Tue, 22 Dec 2026 00:36:36 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Công ty chứng khoán nhận định gì về đáy 1600 điểm?",
-      "link": "https://vneconomy.vn/cong-ty-chung-khoan-nhan-dinh-gi-ve-day-1600-diem.htm",
-      "published": "Mon, 21 Dec 2026 14:39:28 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Khối ngoại vẫn xả hàng đều đặn, bán ròng thêm hơn 700 tỷ đồng phiên nay",
-      "link": "https://vneconomy.vn/khoi-ngoai-van-xa-hang-deu-dan-ban-rong-them-hon-700-ty-dong-phien-nay.htm",
-      "published": "Mon, 21 Dec 2026 14:38:25 GMT"
+      "source": "VnBusiness - Chứng khoán",
+      "title": "VN-Index thủng 1.600 điểm, nhà đầu tư chờ đến bao giờ mới \"về bờ\"?",
+      "link": "https://vnbusiness.vn//vn-index-thung-1600-diem-nha-dau-tu-cho-den-bao-gio-moi-ve-bo.html",
+      "published": "Fri, 25 Dec 2026 00:53:37 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
@@ -1015,12 +1021,6 @@
       "title": "Cổ phiếu đầu tư công: Kỳ vọng lớn, lợi nhuận là phép thử",
       "link": "https://vnbusiness.vn//co-phieu-dau-tu-cong-ky-vong-lon-loi-nhuan-la-phep-thu.html",
       "published": "Thu, 10 Dec 2026 00:59:15 GMT"
-    },
-    {
-      "source": "VnBusiness - Chứng khoán",
-      "title": "Cựu 'siêu cổ phiếu' tăng trần sau cú rơi 36%",
-      "link": "https://vnbusiness.vn//cuu-sieu-co-phieu-tang-tran-sau-cu-roi-36.html",
-      "published": "Wed, 09 Dec 2026 09:17:18 GMT"
     }
   ]
 }
