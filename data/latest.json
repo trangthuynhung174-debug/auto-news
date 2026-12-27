@@ -1,7 +1,31 @@
 {
-  "collected_at": "2026-12-27T01:14:40.459808+00:00",
+  "collected_at": "2026-12-27T08:21:34.156158+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Góc nhìn chuyên gia: VN-Index rơi vào vùng \"quá bán\", hé lộ loạt nhóm ngành có khả năng dẫn dắt trong năm 2027",
+      "link": "https://cafef.vn/goc-nhin-chuyen-gia-vn-index-roi-vao-vung-qua-ban-he-lo-loat-nhom-nganh-co-kha-nang-dan-dat-trong-nam-2027-18826122713593362.chn",
+      "published": "Sun, 27 Dec 26 13:59:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Vàng có thể trở lại mốc 5.000 USD/ounce năm 2027: Vì sao các ngân hàng lớn vẫn đặt cược vào kim loại quý?",
+      "link": "https://cafef.vn/vang-co-the-tro-lai-moc-5000-usd-ounce-nam-2027-vi-sao-cac-ngan-hang-lon-van-dat-cuoc-vao-kim-loai-quy-188261227093218503.chn",
+      "published": "Sun, 27 Dec 26 10:59:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Công ty vận tải đường sắt đặt mục tiêu doanh thu hơn 6.300 tỷ đồng: Áp lực tăng trưởng trong cuộc đua logistics",
+      "link": "https://cafef.vn/cong-ty-van-tai-duong-sat-dat-muc-tieu-doanh-thu-hon-6300-ty-dong-ap-luc-tang-truong-trong-cuoc-dua-logistics-188261227093546932.chn",
+      "published": "Sun, 27 Dec 26 09:35:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Lưu ý việc cổ phiếu 'chuyển nhà'",
+      "link": "https://cafef.vn/luu-y-viec-co-phieu-chuyen-nha-188261227092925136.chn",
+      "published": "Sun, 27 Dec 26 09:29:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "VISC miễn nhiệm Phó Tổng Giám đốc",
@@ -279,30 +303,6 @@
       "published": "Thu, 24 Dec 26 15:46:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Cổ phiếu HNX sang HoSE, cơ hội đón dòng vốn mới ra sao?",
-      "link": "https://cafef.vn/co-phieu-hnx-sang-hose-co-hoi-don-dong-von-moi-ra-sao-188261224151651892.chn",
-      "published": "Thu, 24 Dec 26 15:16:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Thanh tra Chính phủ phát hiện nhiều vi phạm tại LILAMA",
-      "link": "https://cafef.vn/thanh-tra-chinh-phu-phat-hien-nhieu-vi-pham-tai-lilama-188261224151348257.chn",
-      "published": "Thu, 24 Dec 26 15:13:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "LPBank có tân nữ Chủ tịch sinh năm 1981",
-      "link": "https://cafef.vn/lpbank-co-tan-nu-chu-tich-sinh-nam-1981-188261224140446017.chn",
-      "published": "Thu, 24 Dec 26 15:05:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Chuyên gia chứng khoán dự báo VN-Index năm 2027: Kịch bản lạc quan có thể hướng tới 2.000 điểm",
-      "link": "https://cafef.vn/chuyen-gia-chung-khoan-du-bao-vn-index-nam-2027-kich-ban-lac-quan-co-the-huong-toi-2000-diem-188261224133332947.chn",
-      "published": "Thu, 24 Dec 26 13:33:00 +0700"
-    },
-    {
       "source": "VietstockFinance",
       "title": "Phân tích kỹ thuật chứng khoán Việt Nam: Tuần 28-31/12/2026",
       "link": "http://vietstock.vn/2026/12/phan-tich-ky-thuat-chung-khoan-viet-nam-tuan-28-31122026-585-1527921.htm",
@@ -421,6 +421,36 @@
       "title": "Top cổ phiếu đáng chú ý đầu phiên 24/12",
       "link": "http://vietstock.vn/2026/12/top-co-phieu-dang-chu-y-dau-phien-2412-830-1526792.htm",
       "published": "Thu, 24 Dec 2026 08:00:00 +0700"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Xu thế dòng tiền: Phá đáy 1600 điểm, thị trường sẽ về đâu?",
+      "link": "https://vneconomy.vn/xu-the-dong-tien-pha-day-1600-diem-thi-truong-se-ve-dau.htm",
+      "published": "Sun, 27 Dec 2026 05:07:16 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "VN-Index hồi phục nhẹ, nhà đầu tư thận trọng trước áp lực giảm",
+      "link": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-nha-dau-tu-than-trong-truoc-ap-luc-giam.htm",
+      "published": "Sun, 27 Dec 2026 05:01:07 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Một năm đầu tư đầy sóng gió: 103 quỹ cổ phiếu đồng loạt thua lỗ trong tháng 11/2026, cả năm bốc hơi hơn 13%",
+      "link": "https://vneconomy.vn/mot-nam-dau-tu-day-song-gio-103-quy-co-phieu-dong-loat-thua-lo-trong-thang-112026-ca-nam-boc-hoi-hon-13.htm",
+      "published": "Sun, 27 Dec 2026 05:00:36 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Chuyên gia AI: Ứng dụng AI trên thế giới đang rất sôi động, Việt Nam không thể chậm trễ trong cuộc đua",
+      "link": "https://vneconomy.vn/chuyen-gia-ai-ung-dung-ai-tren-the-gioi-dang-rat-soi-dong-viet-nam-khong-the-cham-tre-trong-cuoc-dua.htm",
+      "published": "Sun, 27 Dec 2026 04:04:36 GMT"
+    },
+    {
+      "source": "VnEconomy - Chứng khoán",
+      "title": "Thị trường thiếu động lực dẫn dắt, thanh khoản vẫn èo uột, khối ngoại tiếp tục bán ròng tuần qua",
+      "link": "https://vneconomy.vn/thi-truong-thieu-dong-luc-dan-dat-thanh-khoan-van-eo-uot-khoi-ngoai-tiep-tuc-ban-rong-tuan-qua.htm",
+      "published": "Sun, 27 Dec 2026 04:04:13 GMT"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -691,36 +721,6 @@
       "title": "Sắc đỏ tiếp tục lan rộng, thanh khoản thấp “giật mình”",
       "link": "https://vneconomy.vn/sac-do-tiep-tuc-lan-rong-thanh-khoan-thap-giat-minh.htm",
       "published": "Wed, 23 Dec 2026 04:57:22 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "\"Cá mập\" Pyn Elite Fund: Nhiều cổ phiếu định giá rất rẻ, P/E 3-4 lần nhưng vẫn có thể giảm thêm",
-      "link": "https://vneconomy.vn/ca-map-pyn-elite-fund-nhieu-co-phieu-dinh-gia-rat-re-pe-3-4-lan-nhung-van-co-the-giam-them.htm",
-      "published": "Wed, 23 Dec 2026 02:58:28 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Bitcoin sắp khép lại quý giảm mạnh nhất kể từ “mùa đông tiền số” 2022",
-      "link": "https://vneconomy.vn/bitcoin-sap-khep-lai-quy-giam-manh-nhat-ke-tu-mua-dong-tien-so-2022.htm",
-      "published": "Wed, 23 Dec 2026 02:57:27 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Chứng khoán Mỹ mất điểm vì cổ phiếu chip lại bị xả, giá dầu leo thang mạnh",
-      "link": "https://vneconomy.vn/chung-khoan-my-mat-diem-vi-co-phieu-chip-lai-bi-xa-gia-dau-leo-thang-manh.htm",
-      "published": "Wed, 23 Dec 2026 01:27:31 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "KIS tổ chức cuộc thi sáng tạo nội dung tài chính trên TikTok",
-      "link": "https://vneconomy.vn/kis-to-chuc-cuoc-thi-sang-tao-noi-dung-tai-chinh-tren-tiktok.htm",
-      "published": "Wed, 23 Dec 2026 01:00:00 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Giá vàng giảm xuống mức thấp nhất 3 tuần do lợi suất trái phiếu kho bạc Mỹ tăng",
-      "link": "https://vneconomy.vn/gia-vang-giam-xuong-muc-thap-nhat-3-tuan-do-loi-suat-trai-phieu-kho-bac-my-tang.htm",
-      "published": "Wed, 23 Dec 2026 00:57:44 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
