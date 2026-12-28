@@ -1,7 +1,13 @@
 {
-  "collected_at": "2026-12-27T20:26:17.545721+00:00",
+  "collected_at": "2026-12-28T00:41:26.356090+00:00",
   "count": 170,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Việt Nam có công ty kiếm hàng chục triệu USD từ một bộ phận của con cá, làm được cả kẹo dẻo, bán sang tận Mỹ và châu Âu",
+      "link": "https://cafef.vn/viet-nam-co-cong-ty-kiem-hang-chuc-trieu-usd-tu-mot-bo-phan-cua-con-ca-lam-duoc-ca-keo-deo-ban-sang-tan-my-va-chau-au-188261227234454706.chn",
+      "published": "Mon, 28 Dec 26 07:04:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "Chuyên gia dự báo thời điểm dòng tiền lớn trở lại thị trường chứng khoán",
@@ -297,10 +303,10 @@
       "published": "Thu, 24 Dec 26 21:24:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Một cá nhân bán ra 12,3 triệu cổ phiếu BMS",
-      "link": "https://cafef.vn/mot-ca-nhan-ban-ra-123-trieu-co-phieu-bms-188261224212223063.chn",
-      "published": "Thu, 24 Dec 26 21:23:00 +0700"
+      "source": "VietstockFinance",
+      "title": "28/12: Đọc gì trước giờ giao dịch chứng khoán?",
+      "link": "http://vietstock.vn/2026/12/2812-doc-gi-truoc-gio-giao-dich-chung-khoan-830-1528152.htm",
+      "published": "Mon, 28 Dec 2026 06:02:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -415,12 +421,6 @@
       "title": "Ngày 24/12/2026: 10 cổ phiếu nóng dưới góc nhìn PTKT của Vietstock",
       "link": "http://vietstock.vn/2026/12/ngay-24122026-10-co-phieu-nong-duoi-goc-nhin-ptkt-cua-vietstock-585-1526782.htm",
       "published": "Thu, 24 Dec 2026 10:00:00 +0700"
-    },
-    {
-      "source": "VietstockFinance",
-      "title": "Áp lực lãi suất, thanh khoản ngân hàng và sự dịch chuyển dòng tiền trên thị trường chứng khoán",
-      "link": "http://vietstock.vn/2026/12/ap-luc-lai-suat-thanh-khoan-ngan-hang-va-su-dich-chuyen-dong-tien-tren-thi-truong-chung-khoan-145-1525315.htm",
-      "published": "Thu, 24 Dec 2026 09:02:00 +0700"
     },
     {
       "source": "VnEconomy - Chứng khoán",
@@ -724,6 +724,12 @@
     },
     {
       "source": "VnBusiness - Chứng khoán",
+      "title": "Chứng khoán 2027: Giá rẻ không còn là lý do để xuống tiền",
+      "link": "https://vnbusiness.vn//chung-khoan-2027-gia-re-khong-con-la-ly-do-de-xuong-tien.html",
+      "published": "Sun, 27 Dec 2026 23:51:08 GMT"
+    },
+    {
+      "source": "VnBusiness - Chứng khoán",
       "title": "Cổ phiếu Bất động sản An Gia miệt mài dò đáy",
       "link": "https://vnbusiness.vn//co-phieu-bat-dong-san-an-gia-miet-mai-do-day.html",
       "published": "Fri, 25 Dec 2026 09:23:35 GMT"
@@ -1015,12 +1021,6 @@
       "title": "SCIC ba lần rao bán Seaprodex, thương vụ 8.500 tỷ đồng 'kẹt' ở đâu?",
       "link": "https://vnbusiness.vn//scic-ba-lan-rao-ban-seaprodex-thuong-vu-8500-ty-dong-ket-o-dau.html",
       "published": "Fri, 11 Dec 2026 04:28:41 GMT"
-    },
-    {
-      "source": "VnBusiness - Chứng khoán",
-      "title": "Phiên 10/12: VN-Index chỉ tăng 0,05 điểm, ngân hàng và chứng khoán vẫn chịu sức ép",
-      "link": "https://vnbusiness.vn//phien-1012-vn-index-chi-tang-005-diem-ngan-hang-va-chung-khoan-van-chiu-suc-ep.html",
-      "published": "Thu, 10 Dec 2026 09:00:53 GMT"
     }
   ]
 }
