@@ -1,7 +1,19 @@
 {
-  "collected_at": "2027-01-01T22:34:35.181472+00:00",
-  "count": 167,
+  "collected_at": "2027-01-02T03:08:15.203790+00:00",
+  "count": 120,
   "items": [
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Chứng khoán Việt Nam ưu tiên gì để hút vốn ngoại?",
+      "link": "https://cafef.vn/chung-khoan-viet-nam-uu-tien-gi-de-hut-von-ngoai-188270102084323794.chn",
+      "published": "Sat, 02 Jan 27 08:43:00 +0700"
+    },
+    {
+      "source": "CafeF - Chứng khoán",
+      "title": "Dabaco (DBC) đặt mục tiêu doanh thu năm 2027 hơn 33.800 tỷ đồng, lợi nhuận sau thuế đạt 1.239 tỷ đồng",
+      "link": "https://cafef.vn/dabaco-dbc-dat-muc-tieu-doanh-thu-nam-2027-hon-33800-ty-dong-loi-nhuan-sau-thue-dat-1239-ty-dong-188270101224516019.chn",
+      "published": "Sat, 02 Jan 27 08:25:00 +0700"
+    },
     {
       "source": "CafeF - Chứng khoán",
       "title": "Bị loại khỏi rổ VN-Diamond, một cổ phiếu bất động sản bất ngờ được các quỹ gom ròng gần 30 triệu đơn vị",
@@ -291,16 +303,10 @@
       "published": "Wed, 30 Dec 26 21:11:00 +0700"
     },
     {
-      "source": "CafeF - Chứng khoán",
-      "title": "Chủ tịch UBCK: Vượt qua thách thức, tận dụng tốt thời cơ xây dựng thị trường chứng khoán Việt Nam phát triển an toàn, minh bạch, hiệu quả",
-      "link": "https://cafef.vn/chu-tich-ubck-vuot-qua-thach-thuc-tan-dung-tot-thoi-co-xay-dung-thi-truong-chung-khoan-viet-nam-phat-trien-an-toan-minh-bach-hieu-qua-1882612301749442.chn",
-      "published": "Wed, 30 Dec 26 17:49:00 +0700"
-    },
-    {
-      "source": "CafeF - Chứng khoán",
-      "title": "Nâng thiết bị nặng 276 tấn lên độ cao gần 21m, Việt Nam vừa hoàn thành nhiệm vụ đặc biệt tại nhà máy điện 1,5 tỷ USD",
-      "link": "https://cafef.vn/nang-thiet-bi-nang-276-tan-len-do-cao-gan-21m-viet-nam-vua-hoan-thanh-nhiem-vu-dac-biet-tai-nha-may-dien-15-ty-usd-188261230174837538.chn",
-      "published": "Wed, 30 Dec 26 17:48:00 +0700"
+      "source": "VietstockFinance",
+      "title": "Những cột mốc giao dịch ấn tượng nhất năm 2026",
+      "link": "http://vietstock.vn/2027/01/nhung-cot-moc-giao-dich-an-tuong-nhat-nam-2026-830-1529965.htm",
+      "published": "Sat, 02 Jan 2027 09:02:00 +0700"
     },
     {
       "source": "VietstockFinance",
@@ -415,294 +421,6 @@
       "title": "Nhịp đập Thị trường 30/12: VN-Index giằng co trong bối cảnh thanh khoản sụt giảm",
       "link": "http://vietstock.vn/2026/12/nhip-dap-thi-truong-3012-vn-index-giang-co-trong-boi-canh-thanh-khoan-sut-giam-1636-1529266.htm",
       "published": "Wed, 30 Dec 2026 16:32:00 +0700"
-    },
-    {
-      "source": "VietstockFinance",
-      "title": "CIG, DCL nói gì về chuỗi giảm sàn liên tiếp?",
-      "link": "http://vietstock.vn/2026/12/cig-dcl-noi-gi-ve-chuoi-giam-san-lien-tiep-830-1529283.htm",
-      "published": "Wed, 30 Dec 2026 11:41:13 +0700"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Thị trường hàng hóa cơ bản 2026: Giá dầu thô và cao su tăng mạnh nhất",
-      "link": "https://vneconomy.vn/thi-truong-hang-hoa-co-ban-2026-gia-dau-tho-va-cao-su-tang-manh-nhat.htm",
-      "published": "Fri, 01 Jan 2027 05:51:35 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Giá vàng và USD đồng loạt tăng mạnh trong phiên cuối năm 2026",
-      "link": "https://vneconomy.vn/gia-vang-va-usd-dong-loat-tang-manh-trong-phien-cuoi-nam-2026.htm",
-      "published": "Fri, 01 Jan 2027 03:59:46 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Chứng khoán Mỹ khép lại năm 2026 bằng chuỗi 4 phiên giảm liên tiếp",
-      "link": "https://vneconomy.vn/chung-khoan-my-khep-lai-nam-2026-bang-chuoi-4-phien-giam-lien-tiep.htm",
-      "published": "Fri, 01 Jan 2027 03:59:15 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "VN-Index kết năm tại 1.579,95 điểm, giảm 11,5% so với năm 2025, khối ngoại mua ròng phiên thứ tư liên tiếp",
-      "link": "https://vneconomy.vn/vn-index-ket-nam-tai-157995-diem-giam-115-so-voi-nam-2025-khoi-ngoai-mua-rong-phien-thu-tu-lien-tiep.htm",
-      "published": "Fri, 01 Jan 2027 01:28:03 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "HOSE công bố chỉ số VNPrime và VNStandard",
-      "link": "https://vneconomy.vn/hose-cong-bo-chi-so-vnprime-va-vnstandard.htm",
-      "published": "Fri, 01 Jan 2027 01:27:45 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "10 sự kiện - vấn đề kinh tế thế giới nổi bật năm 2026",
-      "link": "https://vneconomy.vn/10-su-kien-van-de-kinh-te-the-gioi-noi-bat-nam-2026.htm",
-      "published": "Thu, 31 Dec 2026 14:43:29 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "10 dấu ấn nổi bật kinh tế - xã hội năm 2026",
-      "link": "https://vneconomy.vn/10-dau-an-noi-bat-kinh-te-xa-hoi-nam-2026.htm",
-      "published": "Thu, 31 Dec 2026 14:41:59 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "“Xanh” liền 3 phiên cuối năm, VN-Index vẫn giảm 11,46% cả năm 2026",
-      "link": "https://vneconomy.vn/xanh-lien-3-phien-cuoi-nam-vn-index-van-giam-1146-ca-nam-2026.htm",
-      "published": "Thu, 31 Dec 2026 08:39:56 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Bitcoin là tài sản chính giảm giá mạnh nhất thế giới năm nay",
-      "link": "https://vneconomy.vn/bitcoin-la-tai-san-chinh-giam-gia-manh-nhat-the-gioi-nam-nay.htm",
-      "published": "Thu, 31 Dec 2026 08:22:51 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Một công ty chứng khoán dự báo VN-Index có thể tăng hơn 20% trong năm 2027",
-      "link": "https://vneconomy.vn/mot-cong-ty-chung-khoan-du-bao-vn-index-co-the-tang-hon-20-trong-nam-2027.htm",
-      "published": "Thu, 31 Dec 2026 07:19:19 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Bán tháo trái phiếu kho bạc Mỹ trong năm 2026 đưa lợi suất lên mức cao nhất 25 năm",
-      "link": "https://vneconomy.vn/ban-thao-trai-phieu-kho-bac-my-trong-nam-2026-dua-loi-suat-len-muc-cao-nhat-25-nam.htm",
-      "published": "Thu, 31 Dec 2026 07:16:52 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Dự báo Fed cắt giảm lãi suất vào nửa cuối năm 2027, giúp tái định giá và cải thiện vốn ngoại vào Việt Nam",
-      "link": "https://vneconomy.vn/du-bao-fed-cat-giam-lai-suat-vao-nua-cuoi-nam-2027-giup-tai-dinh-gia-va-cai-thien-von-ngoai-vao-viet-nam.htm",
-      "published": "Thu, 31 Dec 2026 07:16:23 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Blue-chips kéo VN-Index tăng, cổ phiếu ngân hàng, chứng khoán nổi bật",
-      "link": "https://vneconomy.vn/blue-chips-keo-vn-index-tang-co-phieu-ngan-hang-chung-khoan-noi-bat.htm",
-      "published": "Thu, 31 Dec 2026 05:02:47 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Điểm danh những rủi ro ảnh hưởng tới thị trường chứng khoán 2027",
-      "link": "https://vneconomy.vn/diem-danh-nhung-rui-ro-anh-huong-toi-thi-truong-chung-khoan-2027.htm",
-      "published": "Thu, 31 Dec 2026 03:28:14 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Cổ phiếu ngân hàng rẻ nhất nhiều năm, cơ hội nào cho 2027?",
-      "link": "https://vneconomy.vn/co-phieu-ngan-hang-re-nhat-nhieu-nam-co-hoi-nao-cho-2027.htm",
-      "published": "Thu, 31 Dec 2026 03:18:01 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Giới chức Fed lo ngại về lạm phát, dự báo lãi suất tiếp tục tăng",
-      "link": "https://vneconomy.vn/gioi-chuc-fed-lo-ngai-ve-lam-phat-du-bao-lai-suat-tiep-tuc-tang.htm",
-      "published": "Thu, 31 Dec 2026 03:15:55 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Điều gì khiến giá cổ phiếu Tesla trượt dốc trong năm 2026?",
-      "link": "https://vneconomy.vn/dieu-gi-khien-gia-co-phieu-tesla-truot-doc-trong-nam-2026.htm",
-      "published": "Thu, 31 Dec 2026 03:15:26 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Quỹ ngoại: Định giá rẻ sẽ sớm trở thành động lực hỗ trợ thị trường trong năm 2027?",
-      "link": "https://vneconomy.vn/quy-ngoai-dinh-gia-re-se-som-tro-thanh-dong-luc-ho-tro-thi-truong-trong-nam-2027.htm",
-      "published": "Thu, 31 Dec 2026 02:11:51 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Chứng khoán Mỹ giảm liền 3 phiên vì cổ phiếu công nghệ bị bán mạnh, giá dầu sụt 3%",
-      "link": "https://vneconomy.vn/chung-khoan-my-giam-lien-3-phien-vi-co-phieu-cong-nghe-bi-ban-manh-gia-dau-sut-3.htm",
-      "published": "Thu, 31 Dec 2026 01:23:24 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Dự báo vốn thụ động FTSE giải ngân 2,2 tỷ USD, MSCI đưa vào theo dõi nâng hạng trong tháng 6/2027",
-      "link": "https://vneconomy.vn/du-bao-von-thu-dong-ftse-giai-ngan-22-ty-usd-msci-dua-vao-theo-doi-nang-hang-trong-thang-62027.htm",
-      "published": "Thu, 31 Dec 2026 00:51:07 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Các dự báo về giá bitcoin 2027 dao động từ 25.000 USD đến 150.000 USD",
-      "link": "https://vneconomy.vn/cac-du-bao-ve-gia-bitcoin-2027-dao-dong-tu-25000-usd-den-150000-usd.htm",
-      "published": "Thu, 31 Dec 2026 00:50:22 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Chứng khoán Trung Quốc sắp khép lại năm tệ nhất 4 năm",
-      "link": "https://vneconomy.vn/chung-khoan-trung-quoc-sap-khep-lai-nam-te-nhat-4-nam.htm",
-      "published": "Thu, 31 Dec 2026 00:50:05 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Vàng tiếp tục trượt giá sau biên bản cuộc họp Fed, USD không ngừng tăng",
-      "link": "https://vneconomy.vn/vang-tiep-tuc-truot-gia-sau-bien-ban-cuoc-hop-fed-usd-khong-ngung-tang.htm",
-      "published": "Thu, 31 Dec 2026 00:49:22 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Tự doanh và khối ngoại đồng loạt mua ròng cuối năm tổng giá trị hơn 1.000 tỷ",
-      "link": "https://vneconomy.vn/tu-doanh-va-khoi-ngoai-dong-loat-mua-rong-cuoi-nam-tong-gia-tri-hon-1000-ty.htm",
-      "published": "Wed, 30 Dec 2026 15:38:55 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "VN-Index hồi phục nhẹ, kỳ vọng vượt 1600 điểm",
-      "link": "https://vneconomy.vn/vn-index-hoi-phuc-nhe-ky-vong-vuot-1600-diem.htm",
-      "published": "Wed, 30 Dec 2026 15:38:19 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Không phải lãi suất, tăng trưởng lợi nhuận và vốn ngoại sẽ hỗ trợ tái định giá thị trường năm 2027",
-      "link": "https://vneconomy.vn/khong-phai-lai-suat-tang-truong-loi-nhuan-va-von-ngoai-se-ho-tro-tai-dinh-gia-thi-truong-nam-2027.htm",
-      "published": "Wed, 30 Dec 2026 12:24:06 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Châu Á có thể sẽ là biến số quyết định giá dầu thô trong năm 2027",
-      "link": "https://vneconomy.vn/chau-a-co-the-se-la-bien-so-quyet-dinh-gia-dau-tho-trong-nam-2027.htm",
-      "published": "Wed, 30 Dec 2026 11:31:59 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Khối ngoại mua ròng phiên thứ ba liên tiếp, tiền nội cực nhỏ",
-      "link": "https://vneconomy.vn/khoi-ngoai-mua-rong-phien-thu-ba-lien-tiep-tien-noi-cuc-nho.htm",
-      "published": "Wed, 30 Dec 2026 08:41:43 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "KIS tăng gấp đôi quy mô cuộc thi Content Challenge mùa 2",
-      "link": "https://vneconomy.vn/kis-tang-gap-doi-quy-mo-cuoc-thi-content-challenge-mua-2.htm",
-      "published": "Wed, 30 Dec 2026 07:52:21 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Bộ Công an, Bộ Tài chính và Ngân hàng Nhà nước ký kết quy chế phối hợp quản lý thị trường tài sản mã hóa",
-      "link": "https://vneconomy.vn/bo-cong-an-bo-tai-chinh-va-ngan-hang-nha-nuoc-ky-ket-quy-che-phoi-hop-quan-ly-thi-truong-tai-san-ma-hoa.htm",
-      "published": "Wed, 30 Dec 2026 07:31:05 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Tiền nghỉ Tết sớm, thị trường giằng co biên độ hẹp",
-      "link": "https://vneconomy.vn/tien-nghi-tet-som-thi-truong-giang-co-bien-do-hep.htm",
-      "published": "Wed, 30 Dec 2026 05:04:25 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Dòng tiền ETF toàn cầu đảo chiều mạnh, hàng chục tỷ USD rút khỏi chứng khoán Mỹ, Việt Nam bất ngờ hút tiền",
-      "link": "https://vneconomy.vn/dong-tien-etf-toan-cau-dao-chieu-manh-hang-chuc-ty-usd-rut-khoi-chung-khoan-my-viet-nam-bat-ngo-hut-tien.htm",
-      "published": "Wed, 30 Dec 2026 03:34:00 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Dự báo giá dầu giảm, Fed chỉ tăng lãi suất thêm một lần trong năm 2027, có tính đến bong bóng AI đổ vỡ",
-      "link": "https://vneconomy.vn/du-bao-gia-dau-giam-fed-chi-tang-lai-suat-them-mot-lan-trong-nam-2027-co-tinh-den-bong-bong-ai-do-vo.htm",
-      "published": "Wed, 30 Dec 2026 03:33:25 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Chứng khoán Mỹ giảm hai phiên liên tiếp, giá dầu sắp hoàn tất năm tăng gần 50%",
-      "link": "https://vneconomy.vn/chung-khoan-my-giam-hai-phien-lien-tiep-gia-dau-sap-hoan-tat-nam-tang-gan-50.htm",
-      "published": "Wed, 30 Dec 2026 01:42:23 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Giá vàng tiếp tục trượt dốc, USD không ngừng tăng",
-      "link": "https://vneconomy.vn/gia-vang-tiep-tuc-truot-doc-usd-khong-ngung-tang.htm",
-      "published": "Wed, 30 Dec 2026 00:49:38 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Margin lập đỉnh, thanh khoản hồi phục: Cổ phiếu chứng khoán có cơ hội tốt trong năm 2027?",
-      "link": "https://vneconomy.vn/margin-lap-dinh-thanh-khoan-hoi-phuc-co-phieu-chung-khoan-co-co-hoi-tot-trong-nam-2027.htm",
-      "published": "Wed, 30 Dec 2026 00:33:44 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Tác động của mặt bằng lãi suất cao vẫn tạo áp lực cho chứng khoán trong năm 2027?",
-      "link": "https://vneconomy.vn/tac-dong-cua-mat-bang-lai-suat-cao-van-tao-ap-luc-cho-chung-khoan-trong-nam-2027.htm",
-      "published": "Wed, 30 Dec 2026 00:32:57 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "VN-Index hồi phục tích cực, có cơ hội thử thách mốc 1600 điểm",
-      "link": "https://vneconomy.vn/vn-index-hoi-phuc-tich-cuc-co-co-hoi-thu-thach-moc-1600-diem.htm",
-      "published": "Tue, 29 Dec 2026 15:42:00 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Đối mặt khoản lỗ 23 tỷ USD, Strategy tạm dừng mua bitcoin",
-      "link": "https://vneconomy.vn/doi-mat-khoan-lo-23-ty-usd-strategy-tam-dung-mua-bitcoin.htm",
-      "published": "Tue, 29 Dec 2026 13:06:28 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Khối ngoại bất ngờ bắt đáy, mua ròng 550 tỷ trong phiên hôm nay",
-      "link": "https://vneconomy.vn/khoi-ngoai-bat-ngo-bat-day-mua-rong-550-ty-trong-phien-hom-nay.htm",
-      "published": "Tue, 29 Dec 2026 13:06:15 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Đồng USD vững giá ở mức cao, tiến tới hoàn tất một năm tăng mạnh",
-      "link": "https://vneconomy.vn/dong-usd-vung-gia-o-muc-cao-tien-toi-hoan-tat-mot-nam-tang-manh.htm",
-      "published": "Tue, 29 Dec 2026 09:14:31 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Những dự báo trái ngược về đỉnh và đáy của VN-Index năm 2027",
-      "link": "https://vneconomy.vn/nhung-du-bao-trai-nguoc-ve-dinh-va-day-cua-vn-index-nam-2027.htm",
-      "published": "Tue, 29 Dec 2026 08:41:19 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Từ sốt AI, lãi suất đến cú sốc dầu mỏ: Nhìn lại Phố Wall năm 2026 qua 6 biểu đồ",
-      "link": "https://vneconomy.vn/tu-sot-ai-lai-suat-den-cu-soc-dau-mo-nhin-lai-pho-wall-nam-2026-qua-6-bieu-do.htm",
-      "published": "Tue, 29 Dec 2026 08:36:56 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Nhà đầu tư chứng khoán Mỹ đối mặt 3 câu hỏi lớn trong năm 2027",
-      "link": "https://vneconomy.vn/nha-dau-tu-chung-khoan-my-doi-mat-3-cau-hoi-lon-trong-nam-2027.htm",
-      "published": "Tue, 29 Dec 2026 08:36:14 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Cổ phiếu ngân hàng phục hồi ấn tượng, khối ngoại mua ròng gần 560 tỷ",
-      "link": "https://vneconomy.vn/co-phieu-ngan-hang-phuc-hoi-an-tuong-khoi-ngoai-mua-rong-gan-560-ty.htm",
-      "published": "Tue, 29 Dec 2026 08:34:59 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Lãi suất cao, điểm tên loạt cổ phiếu phòng thủ: Cổ tức hai chữ số, tiền mặt nhiều",
-      "link": "https://vneconomy.vn/lai-suat-cao-diem-ten-loat-co-phieu-phong-thu-co-tuc-hai-chu-so-tien-mat-nhieu.htm",
-      "published": "Tue, 29 Dec 2026 07:40:57 GMT"
-    },
-    {
-      "source": "VnEconomy - Chứng khoán",
-      "title": "Thanh khoản cải thiện, cổ phiếu chứng khoán bất ngờ đảo chiều cả loạt",
-      "link": "https://vneconomy.vn/thanh-khoan-cai-thien-co-phieu-chung-khoan-bat-ngo-dao-chieu-ca-loat.htm",
-      "published": "Tue, 29 Dec 2026 05:07:23 GMT"
     },
     {
       "source": "VnBusiness - Chứng khoán",
